@@ -1,0 +1,39 @@
+{
+  "name": "@uistate/css",
+  "version": "1.0.0",
+  "description": "Zero-build CSS-native state management using CSS custom properties and data attributes",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cssState": "./cssState.js",
+    "./stateSerializer": "./stateSerializer.js",
+    "./templateManager": "./templateManager.js"
+  },
+  "files": [
+    "index.js",
+    "cssState.js",
+    "stateSerializer.js",
+    "templateManager.js"
+  ],
+  "keywords": [
+    "css-state",
+    "css-custom-properties",
+    "css-variables",
+    "state-management",
+    "zero-build",
+    "no-framework",
+    "declarative",
+    "data-attributes",
+    "theming",
+    "wordpress",
+    "static-sites",
+    "progressive-enhancement"
+  ],
+  "author": "Ajdin Imsirovic",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ImsirovicAjdin/uistate-css"
+  }
+}
