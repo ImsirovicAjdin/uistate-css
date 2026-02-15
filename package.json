@@ -1,34 +1,51 @@
 {
   "name": "@uistate/css",
-  "version": "1.0.0",
-  "description": "Zero-build CSS-native state management using CSS custom properties and data attributes",
+  "version": "2.0.1",
+  "description": "State-driven CSS: runtime reactive styling, design tokens, typed validation, and relational constraints",
   "type": "module",
   "main": "index.js",
+  "scripts": {
+    "postinstall": "node self-test.js",
+    "test": "node tests/css.test.js",
+    "self-test": "node self-test.js"
+  },
   "exports": {
     ".": "./index.js",
+    "./styleEngine": "./styleEngine.js",
+    "./designSystem": "./designSystem.js",
+    "./typedCSS": "./typedCSS.js",
+    "./relationalCSS": "./relationalCSS.js",
     "./cssState": "./cssState.js",
     "./stateSerializer": "./stateSerializer.js",
     "./templateManager": "./templateManager.js"
   },
   "files": [
     "index.js",
+    "styleEngine.js",
+    "designSystem.js",
+    "typedCSS.js",
+    "relationalCSS.js",
     "cssState.js",
     "stateSerializer.js",
-    "templateManager.js"
+    "templateManager.js",
+    "self-test.js"
   ],
+  "peerDependencies": {
+    "@uistate/core": ">=5.0.0"
+  },
   "keywords": [
-    "css-state",
+    "state-driven-css",
+    "design-tokens",
+    "typed-css",
+    "relational-css",
     "css-custom-properties",
-    "css-variables",
-    "state-management",
-    "zero-build",
-    "no-framework",
-    "declarative",
-    "data-attributes",
+    "reactive-styles",
     "theming",
-    "wordpress",
-    "static-sites",
-    "progressive-enhancement"
+    "design-system",
+    "runtime-css",
+    "wcag-contrast",
+    "state-management",
+    "zero-build"
   ],
   "author": "Ajdin Imsirovic",
   "license": "MIT",

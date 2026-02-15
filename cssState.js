@@ -206,7 +206,7 @@ const createCssState = (initialState = {}, serializer = StateSerializer) => {
 };
 
 // Create a singleton instance for easy usage
-const UIstate = createCssState();
+const CSSstate = createCssState();
 
 export { createCssState };
-export default UIstate;
+export default CSSstate;

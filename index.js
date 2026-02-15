@@ -1,15 +1,18 @@
 /**
- * @uistate/css - Zero-build CSS-native state management
+ * @uistate/css: State-driven CSS
  *
- * Uses CSS custom properties and data attributes as the state transport layer.
- * Works in any HTML page — no bundler, no framework required.
+ * Runtime reactive styling powered by eventState paths.
+ * Includes: style engine, design system tokens, typed CSS validation,
+ * relational constraints, plus legacy CSS custom property state management.
  */
 
-// Primary: CSS State
+// v2: State-driven CSS
+export { createStyleEngine } from './styleEngine.js';
+export { createDesignSystem } from './designSystem.js';
+export { createTypedCSS } from './typedCSS.js';
+export { createRelationalCSS } from './relationalCSS.js';
+
+// v1: CSS custom property state management (legacy)
 export { createCssState } from './cssState.js';
-
-// Serialization: CSS ↔ JS value transformation
 export { default as stateSerializer, createSerializer, escapeCssValue, unescapeCssValue } from './stateSerializer.js';
-
-// Templating: Component mounting and event delegation
 export { createTemplateManager, TemplateManager } from './templateManager.js';
